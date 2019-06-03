@@ -1,1 +1,3 @@
 Welcome to the resume-generator wiki!
+
+This wiki will show you how to use the resume-generator to create interview-worthy resume with nothing more than a simple xml file containing your basic info. The output file will showcase your achievements in a sexy default style template, if you desire a different look then you will need to brush up on your CSS to override the default styles in whatever elements you see fit.
