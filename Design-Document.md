@@ -27,10 +27,13 @@
 <Template>
     <Resume>
         <html>
-        <head><title>...</head>
+        <head>
+            <title>My Example</title>
+            <link rel="stylesheet" href="styles.css">
+        </head>
         <body>
             <header>
-                <p id="Details">{{Address}} {{Phone}}</p>
+               <p id="Details">{{Address}} {{Phone}}</p>
             </header>
             <section>
                 <h2>Education</h2>
